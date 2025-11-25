@@ -22,4 +22,19 @@
   display: flex;
   justify-content: center;
   align-items: center;
+}
+.container .item1 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  background-color: rgb(151, 226, 226);
+}
+.container .item3 {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  background-color: rgb(140, 236, 204);
+}
+.container .item4 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  background-color: rgb(101, 55, 82);
 }/*# sourceMappingURL=style.css.map */
